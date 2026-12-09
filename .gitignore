@@ -29,3 +29,6 @@ sehyung-*.png
 # Next.js 빌드 아티팩트 (sajutalk/ 외 위치)
 .next/
 .dev-screenshots/
+
+# DB backups with personal data - never commit (2026-12-09)
+backup/
